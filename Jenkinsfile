@@ -2,6 +2,11 @@
 pipeline {
     agent any
 
+    environment {
+        NETLIFY_SITE_ID = '72288667-241f-43d1-9c5c-5f34a1acc55a'
+        NETLIFY_AUTH_TOKEN = credentials('netlify-token')
+    }
+
     stages {
         stage('Build') {
             agent {
@@ -99,8 +104,6 @@ pipeline {
             }
 
             environment {
-                NETLIFY_SITE_ID = '72288667-241f-43d1-9c5c-5f34a1acc55a'
-                NETLIFY_AUTH_TOKEN = credentials('netlify-token')
                 CI_ENVIRONMENT_URL = "https://hilarious-gecko-f3ace0.netlify.app"
             }
 
