@@ -101,7 +101,7 @@ pipeline {
             }
 
             environment {
-                CI_ENVIRONMENT_URL = "https://hilarious-gecko-f3ace0.netlify.app"
+                CI_ENVIRONMENT_URL = 'https://hilarious-gecko-f3ace0.netlify.app'
             }
 
             steps {
