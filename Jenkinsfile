@@ -40,7 +40,6 @@ pipeline {
                         sh '''
                             test -f build/index.html
                             echo "Build index.html exists"
-
                             npm test
                         '''
                     }
@@ -56,7 +55,6 @@ pipeline {
                         docker {
                             image 'mcr.microsoft.com/playwright:v1.39.0-jammy'
                             reuseNode true
-                            args '-u root:root'
                         }
                     }
                     steps {
@@ -99,7 +97,6 @@ pipeline {
                 docker {
                     image 'mcr.microsoft.com/playwright:v1.39.0-jammy'
                     reuseNode true
-                    args '-u root:root'
                 }
             }
 
